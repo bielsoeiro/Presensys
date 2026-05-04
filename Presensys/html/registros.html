@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Registros</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div>
+    <h2>Presensys</h2>
+    <span>Sistema de Presença</span>
+
+    <ul class="menu">
+      <li><a href="index.html"><i class="fa fa-chart-line"></i>Dashboard</a></li>
+      <li><a href="lista.html"><i class="fa fa-list"></i>Lista de Presença</a></li>
+      <li><a href="historico.html"><i class="fa fa-clock"></i>Histórico</a></li>
+      <li class="active"><a href="registros.html"><i class="fa fa-file"></i>Registros</a></li>
+      <li><a href="turmas.html"><i class="fa fa-users"></i>Turmas</a></li>
+      <li><a href="alunos.html"><i class="fa fa-user"></i>Alunos</a></li>
+    </ul>
+  </div>
+
+  <div class="logout">Sair</div>
+</aside>
+
+<!-- CONTEÚDO -->
+<div class="main">
+  <h1>Verificação de Registros</h1>
+  <p class="subtitle">Auditoria de registros de presença</p>
+
+  <!-- FILTROS -->
+  <div class="top-bar">
+    <input type="date" value="2026-05-03">
+
+    <select>
+      <option>Todas as turmas</option>
+      <option>Eng. Software</option>
+      <option>ADS</option>
+    </select>
+
+    <select>
+      <option>Todos os tipos</option>
+      <option>Automático</option>
+      <option>Manual</option>
+    </select>
+  </div>
+
+  <!-- TABELA -->
+  <div class="card">
+    <h3><i class="fa fa-filter"></i> Logs de Registro</h3>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>Matrícula</th>
+          <th>Data</th>
+          <th>Horário</th>
+          <th>Tipo</th>
+          <th>Validado por</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Ana Carolina Silva</td>
+          <td>2021001</td>
+          <td>02/05/2026</td>
+          <td>14:03</td>
+          <td><span class="status presente">Automático</span></td>
+          <td>Sistema</td>
+        </tr>
+
+        <tr>
+          <td>Bruno Henrique Costa</td>
+          <td>2021002</td>
+          <td>02/05/2026</td>
+          <td>14:01</td>
+          <td><span class="status presente">Automático</span></td>
+          <td>Sistema</td>
+        </tr>
+
+        <tr>
+          <td>Eduarda Lima</td>
+          <td>2021005</td>
+          <td>02/05/2026</td>
+          <td>14:15</td>
+          <td><span class="status manual">Manual</span></td>
+          <td>Prof. João Silva</td>
+        </tr>
+
+        <tr>
+          <td>Felipe Rodrigues</td>
+          <td>2021006</td>
+          <td>01/05/2026</td>
+          <td>14:05</td>
+          <td><span class="status presente">Automático</span></td>
+          <td>Sistema</td>
+        </tr>
+
+        <tr>
+          <td>Gabriela Mendes</td>
+          <td>2021007</td>
+          <td>01/05/2026</td>
+          <td>14:10</td>
+          <td><span class="status manual">Manual</span></td>
+          <td>Prof. Maria Santos</td>
+        </tr>
+
+        <tr>
+          <td>Henrique Alves</td>
+          <td>2021008</td>
+          <td>01/05/2026</td>
+          <td>14:02</td>
+          <td><span class="status presente">Automático</span></td>
+          <td>Sistema</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- PAGINAÇÃO -->
+    <div style="margin-top:15px;">
+      <span>‹ Previous</span>
+      <button class="btn">1</button>
+      <button class="btn">2</button>
+      <button class="btn">3</button>
+      <span>Next ›</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- ACTIVE AUTOMÁTICO -->
+<script>
+  const links = document.querySelectorAll('.menu a');
+  const currentPage = window.location.pathname.split("/").pop();
+
+  links.forEach(link => {
+    if (link.getAttribute("href") === currentPage) {
+      link.parentElement.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>

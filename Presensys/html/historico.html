@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Histórico</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div>
+    <h2>Presensys</h2>
+    <span>Sistema de Presença</span>
+
+    <ul class="menu">
+      <li>
+        <a href="index.html">
+          <i class="fa fa-chart-line"></i>
+          <span>Dashboard</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="lista.html">
+          <i class="fa fa-list"></i>
+          <span>Lista de Presença</span>
+        </a>
+      </li>
+
+      <li class="active">
+        <a href="historico.html">
+          <i class="fa fa-clock"></i>
+          <span>Histórico</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="registros.html">
+          <i class="fa fa-file"></i>
+          <span>Registros</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="turmas.html">
+          <i class="fa fa-users"></i>
+          <span>Turmas</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="alunos.html">
+          <i class="fa fa-user"></i>
+          <span>Alunos</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <div class="logout">Sair</div>
+</aside>
+
+<!-- CONTEÚDO -->
+<div class="main">
+  <h1>Histórico de Aulas</h1>
+  <p class="subtitle">Visualize a frequência de aulas anteriores</p>
+
+  <div class="historico-grid">
+
+    <!-- CALENDÁRIO -->
+    <div class="card calendario">
+      <h3><i class="fa fa-calendar"></i> Calendário</h3>
+
+      <div class="calendar-box">
+        <div class="calendar-header">
+          <button>&lt;</button>
+          <span>May 2026</span>
+          <button>&gt;</button>
+        </div>
+
+        <div class="calendar-days">
+          <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+        </div>
+
+        <div class="calendar-dates">
+          <span class="disabled">26</span>
+          <span class="disabled">27</span>
+          <span class="disabled">28</span>
+          <span class="disabled">29</span>
+          <span class="disabled">30</span>
+          <span>1</span>
+          <span>2</span>
+
+          <span>3</span>
+          <span class="today">4</span>
+          <span>5</span>
+          <span>6</span>
+          <span>7</span>
+          <span>8</span>
+          <span class="active">9</span>
+
+          <span>10</span><span>11</span><span>12</span>
+          <span>13</span><span>14</span><span>15</span><span>16</span>
+
+          <span>17</span><span>18</span><span>19</span>
+          <span>20</span><span>21</span><span>22</span><span>23</span>
+
+          <span>24</span><span>25</span><span>26</span>
+          <span>27</span><span>28</span><span>29</span><span>30</span>
+
+          <span>31</span>
+        </div>
+      </div>
+
+      <div class="legenda">
+        <span class="dot"></span> Dias com aula
+      </div>
+    </div>
+
+    <!-- RESUMO -->
+    <div class="card resumo">
+      <h3>Resumo do Dia Selecionado</h3>
+      <p class="data">sábado, 9 de maio de 2026</p>
+
+      <div class="resumo-card">
+        <div class="top">
+          <div>
+            <h4>Arquitetura de Software</h4>
+            <span>Eng. Software - 5º Período</span>
+          </div>
+          <div class="badge">92% presença</div>
+        </div>
+
+        <div class="barra">
+          <div style="width:92%"></div>
+        </div>
+
+        <div class="info">
+          <span>14:00 - 16:00</span>
+          <span>39 de 42 alunos</span>
+        </div>
+
+        <button class="btn">Ver lista completa</button>
+      </div>
+
+      <p class="empty">Nenhuma outra aula neste dia</p>
+    </div>
+
+  </div>
+</div>
+
+<!-- JS (opcional pra active automático depois) -->
+<script src="historico.js"></script>
+
+</body>
+</html>

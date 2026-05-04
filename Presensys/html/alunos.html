@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Alunos</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<aside class="sidebar">
+  <div>
+    <h2>Presensys</h2>
+    <span>Sistema de Presença</span>
+
+    <ul class="menu">
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="lista.html">Lista</a></li>
+      <li><a href="historico.html">Histórico</a></li>
+      <li><a href="registros.html">Registros</a></li>
+      <li><a href="turmas.html">Turmas</a></li>
+      <li class="active"><a href="alunos.html">Alunos</a></li>
+    </ul>
+  </div>
+
+  <div class="logout">Sair</div>
+</aside>
+
+<div class="main">
+  <div class="header-flex">
+    <div>
+      <h1>Alunos</h1>
+      <p class="subtitle">Gerencie os alunos cadastrados</p>
+    </div>
+    <button class="btn primary"><i class="fa fa-plus"></i> Novo Aluno</button>
+  </div>
+
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>Matrícula</th>
+          <th>Turma</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+     <tbody>
+<tr><td>Ana Silva</td><td>2021001</td><td>Engenharia</td><td><i class="fa fa-pen"></i><i class="fa fa-trash red"></i></td></tr>
+<tr><td>Bruno Costa</td><td>2021002</td><td>ADS</td><td><i class="fa fa-pen"></i><i class="fa fa-trash red"></i></td></tr>
+<tr><td>Carla Mendes</td><td>2021003</td><td>Sistemas</td><td><i class="fa fa-pen"></i><i class="fa fa-trash red"></i></td></tr>
+
+</tbody>
+    </table>
+  </div>
+</div>
+
+</body>
+</html>

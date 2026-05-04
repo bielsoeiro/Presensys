@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Presensys Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Ícones -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div>
+    <h2>Presensys</h2>
+    <span>Sistema de Presença</span>
+
+    <ul class="menu">
+  <li class="active">
+    <a href="index.html">
+      <i class="fa fa-chart-line"></i>
+      <span>Dashboard</span>
+    </a>
+  </li>
+
+  <li>
+    <a href="lista.html">
+      <i class="fa fa-list"></i>
+      <span>Lista de Presença</span>
+    </a>
+  </li>
+
+  <li>
+    <a href="historico.html">
+      <i class="fa fa-clock"></i>
+      <span>Histórico</span>
+    </a>
+  </li>
+
+  <li>
+    <a href="registros.html">
+      <i class="fa fa-file"></i>
+      <span>Registros</span>
+    </a>
+  </li>
+
+  <li>
+    <a href="turmas.html">
+      <i class="fa fa-users"></i>
+      <span>Turmas</span>
+    </a>
+  </li>
+
+  <li>
+    <a href="alunos.html">
+      <i class="fa fa-user"></i>
+      <span>Alunos</span>
+    </a>
+  </li>
+</ul>
+  </div>
+
+  <div class="logout">
+    <i class="fa fa-sign-out-alt"></i> Sair
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+  <h1>Dashboard</h1>
+  <p class="subtitle">Visão geral da frequência em tempo real</p>
+
+  <!-- AULA -->
+  <div class="card aula">
+    <div>
+      <h3>Engenharia de Software - 5º Período</h3>
+      <p>Arquitetura de Software</p>
+      <span>14:00 - 16:00 | Sala: Lab 301</span>
+    </div>
+    <div class="badge">Aula em andamento</div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="card">
+      <p>Total de Alunos</p>
+      <h2>42</h2>
+      <span>Matriculados na turma</span>
+    </div>
+
+    <div class="card">
+      <p>Presentes</p>
+      <h2 class="green">38</h2>
+      <div class="progress"><div style="width:90%"></div></div>
+    </div>
+
+    <div class="card">
+      <p>Ausentes</p>
+      <h2 class="red">4</h2>
+      <span>Não registraram presença</span>
+    </div>
+  </div>
+
+  <!-- GRÁFICO -->
+  <div class="card grafico">
+    <h3>Frequência nas Últimas Aulas</h3>
+    <p>Percentual de presença por aula</p>
+
+    <div class="chart-container">
+      <canvas id="grafico"></canvas>
+    </div>
+  </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
